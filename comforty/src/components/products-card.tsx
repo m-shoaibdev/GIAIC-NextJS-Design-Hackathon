@@ -23,7 +23,7 @@ export default function ProductsCard({image, label, labelcolor="bg-softRed", tit
         {/* image and label */}
         <Link href="/all-products/product">
         <div className="relative">
-            <Image src={image} alt="product" />
+            <Image src={image} alt="product" className="w-full h-auto"/>
             {
                 label && (<span className={`text-xs sm:text-13 ${labelcolor} text-white px-2.5 py-1.5 rounded absolute top-3 left-3 lg:top-5 lg:left-5`}>{label}</span>)
             }

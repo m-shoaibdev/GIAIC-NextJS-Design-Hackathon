@@ -16,7 +16,7 @@ export default function About() {
                     </div>
                     <Link href="/" className="text-white bg-white bg-opacity-20 text-sm md:text-base py-2.5 px-3 md:py-3.5 md:px-5 w-fit">View collection</Link>
                 </div>
-                <div className="flex-1 "><Image src={about} alt="about" /></div>
+                <div className="flex-1 self-center"><Image src={about} alt="about" /></div>
             </div>
             <div className="mt-10 mb-16">
                 <h2 className="text-2xl md:text-3xl font-semibold mb-10 capitalize text-center">What makes our Brand Different</h2>
